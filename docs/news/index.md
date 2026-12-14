@@ -4,6 +4,8 @@ Change notices, upgrades, outages and new features, newest first. Major upgrades
 
 ## 2026
 
+<a id="2026-12-16"></a>**December 16.** Hydra's login nodes and the RStudio Server proxy are being updated on Wednesday December 16 and Thursday December 17. We will update hydra-login01 and hydra-login02 one at a time, so please use the other node if one does not answer. The RStudio Server at galaxy.si.edu/R4 cannot be reached while its proxy is updated, but R sessions on it will keep running.
+
 <a id="2026-10-19"></a>**October 19.** The Hydra user documentation is now at https://computing.si.edu/hydra/ and supersedes the pages on the Confluence wiki. The Confluence documentation and any other Hydra documentation sites will soon redirect to https://computing.si.edu/hydra/.
 
 <a id="2026-08-25"></a>**August 25.** GPU jobs that request more CPU slots than GPUs, such as `-pe mthread 4 -l gpu,ngpus=1`, now start as soon as the GPUs and CPUs they request are free. A bug in the job scheduler caused these jobs to erroneously wait while GPUs were free, or be rejected with "no suitable queues". See [details](../software/gpus.md).
